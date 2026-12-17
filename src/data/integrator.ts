@@ -131,7 +131,7 @@ export const plans: Plan[] = [
 
 // Zapis z AI działa na produkcji od 23.10.2026 (App Review Meta i weryfikacja
 // Google przeszły); nowa kampania powstaje wstrzymana, włącza ją człowiek.
-const SZKIC = 'nowa kampania czeka wstrzymana, włączasz ją Ty';
+const SZKIC = 'nowa kampania czeka wstrzymana, o starcie decydujesz Ty';
 const W_PRZYGOTOWANIU = 'w przygotowaniu';
 
 // Wiersz tabeli cennika. `values` idzie w kolejności `plans`: true = jest,
