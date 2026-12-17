@@ -12,7 +12,6 @@
 // mówić o dwóch rzeczach: Integrator danych reklamowych i rozwiązania
 // server-side (sekcja PremiumTeaser).
 import Layout from '../layouts/Layout.astro';
-import SystemLogos from '../components/integrator/SystemLogos.astro';
 import HeroReel from '../components/integrator/HeroReel.astro';
 import FeatureTiles from '../components/integrator/FeatureTiles.astro';
 import LeadQualityChart from '../components/integrator/LeadQualityChart.astro';
@@ -119,7 +118,12 @@ const faq = [
           <span class="inline-block bg-accent/20 text-accent text-xs font-semibold px-3 py-1 rounded-full mb-5 uppercase tracking-wider">
             Integrator danych reklamowych
           </span>
-          <SystemLogos />
+          {/* Same nazwy, bez znaków graficznych: Meta wymaga zgody na logo, Google zaleca tekst (2026-12-17). Tło w style, bo dark.css przyciemnia bg-white. */}
+          <ul class="flex flex-wrap gap-3 mb-5 p-0 list-none" aria-label="Obsługiwane systemy reklamowe">
+            {['Meta Ads', 'Google Ads'].map((nazwa) => (
+              <li style="background:#fff;color:#1a2744" class="inline-flex items-center justify-center rounded-lg px-4 h-10 min-w-[8rem] font-bold text-base">{nazwa}</li>
+            ))}
+          </ul>
           <h1 class="text-3xl md:text-[2.75rem] font-extrabold leading-tight mb-5">
             Twórz kampanie Meta&nbsp;Ads i&nbsp;Google&nbsp;Ads z&nbsp;jednego narzędzia
           </h1>
